@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adeel Shahbaz - Resume</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .resume {
+      width: 850px;
+      margin: 30px auto;
+      background: white;
+      padding: 40px 50px;
+      box-shadow: 0px 0px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Name Section */
+    .name {
+      font-size: 50px;
+      font-weight: 800;
+      margin: 0;
+      line-height: 0.9;
+      color: #222;
+    }
+
+    .title {
+      font-size: 20px;
+      margin-top: 8px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .contact {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    /* Layout with Line */
+    .content {
+      display: flex;
+      margin-top: 30px;
+    }
+
+    .line-area {
+      width: 50px;
+      position: relative;
+    }
+
+    .line {
+      position: absolute;
+      left: 22px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: #4aa3c3;
+    }
+
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: white;
+      border: 3px solid #4aa3c3;
+      position: absolute;
+      left: 14px;
+    }
+
+    .dot.summary { top: 10px; }
+    .dot.skills { top: 175px; }
+    .dot.education { top: 360px; }
+    .dot.projects { top: 520px; }
+
+    /* Right Side Content */
+    .main {
+      flex: 1;
+      padding-left: 20px;
+    }
+
+    .section-title {
+      color: #4aa3c3;
+      font-weight: bold;
+      font-size: 18px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .section-text {
+      font-size: 15px;
+      color: #222;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    /* Skills Layout */
+    .skills-container {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 30px;
+    }
+
+    .skills-container ul {
+      margin: 0;
+      padding-left: 20px;
+      list-style-type: none;
+    }
+
+    .skills-container li {
+      margin-bottom: 6px;
+      font-size: 15px;
+      color: #222;
+    }
+
+    /* Education */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      font-size: 15px;
+      color: #222;
+    }
+
+    .edu-sub {
+      font-weight: bold;
+      margin-top: 5px;
+      margin-bottom: 25px;
+    }
+
+    .date {
+      font-style: italic;
+      font-weight: normal;
+    }
+
+    /* Projects */
+    .project-title {
+      font-weight: bold;
+      font-size: 15px;
+      margin-top: 10px;
+    }
+
+    .project-text {
+      font-size: 15px;
+      margin-top: 4px;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="resume">
+
+    <h1 class="name">ADEEL<br>SHAHBAZ</h1>
+    <div class="title">AI & ML Engineer</div>
+
+    <div class="contact">
+      adeelshahbaz4018@gmail.com <br>
+      Sialkot, Punjab 
+    </div>
+
+    <div class="content">
+
+      <!-- Left Line -->
+      <div class="line-area">
+        <div class="line"></div>
+
+        <div class="dot summary"></div>
+        <div class="dot skills"></div>
+        <div class="dot education"></div>
+        <div class="dot projects"></div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="main">
+
+        <!-- Professional Summary -->
+        <div class="section-title">Professional Summary</div>
+        <div class="section-text">
+          Motivated Computer Science student with expertise in Python and Machine Learning.
+          Experienced in developing AI-based projects including facial emotion detection,
+          robotics path planning, and NLP applications. Seeking opportunities to enhance skills
+          and contribute to innovative software solutions.
+        </div>
+
+        <!-- Skills -->
+        <div class="section-title">Skills</div>
+        <div class="skills-container">
+          <ul>
+            <li>Python</li>
+            <li>Object-oriented programming</li>
+            <li>Natural language processing</li>
+            <li>Blender 3d</li>
+            <li>Seaborn library</li>
+          </ul>
+
+          <ul>
+            <li>Machine learning</li>
+            <li>NumPy library</li>
+            <li>C++</li>
+            <li>Scikit-learn library</li>
+          </ul>
+        </div>
+
+        <!-- Education -->
+        <div class="section-title">Education</div>
+
+        <div class="edu-row">
+          <span>University Of Management & Technology - Sialkot, Punjab, Pakistan</span>
+          <span class="date">Expected in 04/2027</span>
+        </div>
+        <div class="edu-sub">Bachelor in Artificial Intelligence</div>
+
+        <div class="edu-row">
+          <span>Army Public School & College System Sialkot - Sialkot, Punjab, Pakistan</span>
+          <span class="date">08/2023</span>
+        </div>
+        <div class="edu-sub">FSC PRE-ENGINEERING</div>
+
+        <!-- Projects -->
+        <div class="section-title">Projects</div>
+
+        <div class="project-title">1) Robot Path Planning (A Algorithm)</div>
+        <div class="project-text">
+          I made a robotics simulation in Python where a robot finds the shortest path from one
+          point to another using the A* algorithm. The project also shows the path visually,
+          which helped me understand how pathfinding works in robotics.
+        </div>
+
+        <div class="project-title">2) Facial Emotion Detection (Machine Learning Project)</div>
+        <div class="project-text">
+          I developed a face emotion detection system that can identify 7 different emotions
+          from facial images. I used the FER2013 dataset and cleaned the data by removing
+          duplicates and improving the dataset using augmentation. I trained different CNN
+          models and also used EfficientNetB0 to get better results. The model achieved around
+          70% validation accuracy.
+        </div>
+
+        <div class="project-title">3) Nutrition Information System (RAG + NLP Project)</div>
+        <div class="project-text">
+          I created a nutrition information system using NLP. In this project, the system first
+          searches for the relevant information and then generates an answer based on that data.
+          This helped in providing more accurate responses related to nutrition queries.
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
